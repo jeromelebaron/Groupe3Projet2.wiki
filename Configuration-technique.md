@@ -27,7 +27,12 @@ Il faut se rapporter à la page Home pour avoir la description des différents f
 - Récupérer les sources de la branche désirée
 - Restaurer la base de données avec le dump situé dans `/Ressources`
 - Importer les projets maven dans l'ide
-- Faire un maven update pour mettre à jour les projets importés et récupérer les dépendances
+- Faire un `maven update` pour mettre à jour les projets importés et récupérer les dépendances
 - Ajouter un serveur JBoss
 - Modifier le fichier `standalone.xml` pour ajouter la dataSource nécessaire au lancement du projet : le `standalone.xml` d'exemple est dans `/Ressources`
 - Ajouter le dossier `mysql` présent dans le dossier `/Ressources` du dépôt, dans JBoss dans le dossier `/modules/com` (il contient le connecteur mysql et la configuration)
+- Selon l'ide remettre en place les `Facets` JPA et JSF sur les projets `Data` et `WebDiy`
+- Rétablir la configuration du `web.xml` modifiée par Eclipse par la configuration du dépôt
+- Faire un validate sur les projets et à nouveau un `maven update`
+- Si nécessaire modifier les droits d'accès à la base de données pour l'utilisateur configuré
+- Déployer le projet `EAR` dans JBoss et le démarrer
