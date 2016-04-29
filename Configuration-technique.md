@@ -27,5 +27,7 @@ Il faut se rapporter à la page Home pour avoir la description des différents f
 - Récupérer les sources de la branche désirée
 - Restaurer la base de données avec le dump situé dans `/Ressources`
 - Importer les projets maven dans l'ide
+- Faire un maven update pour mettre à jour les projets importés et récupérer les dépendances
 - Ajouter un serveur JBoss
 - Modifier le fichier `standalone.xml` pour ajouter la dataSource nécessaire au lancement du projet : le `standalone.xml` d'exemple est dans `/Ressources`
+- Ajouter le dossier `mysql` présent dans le dossier `/Ressources` du dépôt, dans JBoss dans le dossier `/modules/com` (il contient le connecteur mysql et la configuration)
