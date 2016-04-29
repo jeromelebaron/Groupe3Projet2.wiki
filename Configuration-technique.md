@@ -4,7 +4,7 @@
 
 - La version livrée en production est située sur la branche `master`.
 - La dernière version stable en développement est la branche `develop`.
-- Les fonctionnalités en cours de développement sont des branches addossées à la branche `develop`.
+- Les fonctionnalités en cours de développement sont des branches adossées à la branche `develop`.
 
 Les version en production et en développement sont taguées avec des numéros de version.  
 Il faut se rapporter à la page Home pour avoir la description des différents fonctionnalités ajoutées aux tags.
