@@ -20,3 +20,12 @@ Il faut se rapporter à la page Home pour avoir la description des différents f
 - Technologies FrontOffice
     - JSF 2.0
 - Mysql 5.1
+- Maven 3
+
+##Mise en place du projet
+
+- Récupérer les sources de la branche désirée
+- Restaurer la base de données avec le dump situé dans `/Ressources`
+- Importer les projets maven dans l'ide
+- Ajouter un serveur JBoss
+- Modifier le fichier `standalone.xml` pour ajouter la dataSource nécessaire au lancement du projet : le `standalone.xml` d'exemple est dans `/Ressources`
