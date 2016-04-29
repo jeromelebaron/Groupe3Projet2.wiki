@@ -8,3 +8,15 @@
 
 Les version en production et en développement sont taguées avec des numéros de version.  
 Il faut se rapporter à la page Home pour avoir la description des différents fonctionnalités ajoutées aux tags.
+
+##Environnement technique
+
+- Java jdk 1.7
+- Java JEE 6.0
+- Serveur JBoss Community 7.1
+- Technologies BackOffice
+    - EJB 3.0
+    - JPA 2.0
+- Technologies FrontOffice
+    - JSF 2.0
+- Mysql 5.1
