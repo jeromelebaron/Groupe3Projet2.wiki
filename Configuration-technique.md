@@ -9,6 +9,11 @@
 Les version en production et en développement sont taguées avec des numéros de version.  
 Il faut se rapporter à la page Home pour avoir la description des différents fonctionnalités ajoutées aux tags.
 
+##Configuration GIT
+
+L'outil GIT FLOW est mis en place sur ce projet.  
+Chaque nouvelle fonctionnalité est ajoutée à une branche `Feature`.
+
 ##Environnement technique
 
 - Java jdk 1.7
