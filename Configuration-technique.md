@@ -30,9 +30,9 @@ Après avoir récupéré le dépôt, il faut activer la fonctionnalité Git Flow
 
 ##Mise en place du projet
 
-- Récupérer les sources de la branche désirée
+- Récupérer les sources via un `clone` de l'url [URL dépot](https://github.com/jeromelebaron/Groupe3Projet2.git)
 - Restaurer la base de données avec le dump situé dans `/Ressources`
-- Importer les projets maven dans l'ide
+- Importer les projets maven dans l'IDE
 - Faire un `maven update` pour mettre à jour les projets importés et récupérer les dépendances
 - Ajouter un serveur JBoss
 - Modifier le fichier `standalone.xml` pour ajouter la dataSource nécessaire au lancement du projet : le `standalone.xml` d'exemple est dans `/Ressources`
