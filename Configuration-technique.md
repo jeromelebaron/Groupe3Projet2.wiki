@@ -6,13 +6,14 @@
 - La dernière version stable en développement est la branche `develop`.
 - Les fonctionnalités en cours de développement sont des branches adossées à la branche `develop`.
 
-Les version en production et en développement sont taguées avec des numéros de version.  
+Les versions en production et en développement sont taguées avec des numéros de version.  
 Il faut se rapporter à la page Home pour avoir la description des différents fonctionnalités ajoutées aux tags.
 
 ##Configuration GIT
 
-L'outil GIT FLOW est mis en place sur ce projet.  
-Chaque nouvelle fonctionnalité est ajoutée à une branche `Feature`.
+L'outil GIT Flow est mis en place sur ce projet.  
+Chaque nouvelle fonctionnalité est ajoutée à une branche `Feature`.  
+Après avoir récupéré le dépôt, il faut activer la fonctionnalité Git Flow avec la configuration des branches par défaut.
 
 ##Environnement technique
 
@@ -35,9 +36,9 @@ Chaque nouvelle fonctionnalité est ajoutée à une branche `Feature`.
 - Faire un `maven update` pour mettre à jour les projets importés et récupérer les dépendances
 - Ajouter un serveur JBoss
 - Modifier le fichier `standalone.xml` pour ajouter la dataSource nécessaire au lancement du projet : le `standalone.xml` d'exemple est dans `/Ressources`
-- Ajouter le dossier `mysql` présent dans le dossier `/Ressources` du dépôt, dans JBoss dans le dossier `/modules/com` (il contient le connecteur mysql et la configuration)
-- Selon l'ide remettre en place les `Facets` JPA et JSF sur les projets `Data` et `WebDiy`
-- Rétablir la configuration du `web.xml` modifiée par Eclipse par la configuration du dépôt
-- Faire un validate sur les projets et à nouveau un `maven update`
+- Ajouter le dossier `mysql` (il contient le connecteur mysql et la configuration), présent dans le dossier `/Ressources` du dépôt, dans votre serveur JBoss à l'emplacement `/modules/com` 
+- Selon l'IDE, remettre en place les `Facets` JPA et JSF sur les projets `Data` et `WebDiy`
+- Rétablir la configuration du `web.xml` (du projet `WebDiy`) modifiée par Eclipse par la configuration du dépôt
+- Faire un `validate` sur les projets et à nouveau un `maven update`
 - Si nécessaire modifier les droits d'accès à la base de données pour l'utilisateur configuré
 - Déployer le projet `EAR` dans JBoss et le démarrer
